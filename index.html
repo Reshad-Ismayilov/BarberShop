@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="az">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fffdf9">
+    <meta name="description" content="Ali Barber — Naxçıvanda peşəkar saç, saqqal və üz baxımı. Xidmətlər, endirimli paketlər və əlaqə.">
+    <title>Ali Barber | Stilinizin ünvanı</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Ali Barber ana səhifə">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none"><path d="M12 8l16 24M28 8L12 32M10 7a3 3 0 1 0 0 6 3 3 0 0 0 0-6ZM30 7a3 3 0 1 0 0 6 3 3 0 0 0 0-6ZM10 27a3 3 0 1 0 0 6 3 3 0 0 0 0-6ZM30 27a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </span>
+        <span class="brand-copy"><strong>ALI <i>BARBER</i></strong><small>NAXÇIVAN</small></span>
+      </a>
+      <div class="header-controls">
+        <nav class="main-nav" aria-label="Əsas menyu">
+          <a href="#services">Xidmətlər</a>
+          <a href="#packages">Paketlər</a>
+          <a href="#about">Haqqımda</a>
+          <a href="#contact">Əlaqə</a>
+          <a class="nav-cta" href="https://wa.me/994602060206?text=Salam%2C%20Ali.%20G%C3%B6r%C3%BC%C5%9F%20t%C9%99yin%20etm%C9%99k%20ist%C9%99yir%C9%99m." target="_blank" rel="noopener">Görüş təyin et <span aria-hidden="true">↗</span></a>
+        </nav>
+        <div class="language-picker">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"></path></svg>
+          <button class="language-trigger" id="language-trigger" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="language-options" aria-label="Dili seçin">
+            <span id="current-language">AZ</span>
+          </button>
+          <div class="language-options" id="language-options" role="group" aria-label="Dili seçin" hidden>
+            <button type="button" data-language="az" aria-pressed="true"><span>AZ</span><span>Azərbaycan</span></button>
+            <button type="button" data-language="en" aria-pressed="false"><span>EN</span><span>English</span></button>
+            <button type="button" data-language="ru" aria-pressed="false"><span>RU</span><span>Русский</span></button>
+            <button type="button" data-language="tr" aria-pressed="false"><span>TR</span><span>Türkçe</span></button>
+          </div>
+        </div>
+      </div>
+      <button class="menu-toggle" type="button" aria-label="Menyunu aç" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero section-shell" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> NAXÇIVAN · KİŞİ BƏRBƏRİ</p>
+          <h1>Sizin Stiliniz.<br><em>Sizin imzanızdır.</em></h1>
+          <p class="hero-description">Səliqəli kəsim, dəqiq kontur və sizə yaraşan görünüş. Özünüzə ayırdığınız vaxtın fərqini hiss edin.</p>
+          <div class="hero-actions">
+            <a class="button button-gold" href="#services">Xidmətlərə bax <span aria-hidden="true">↗</span></a>
+            <a class="button button-outline intro-button" href="#about"><span>Ali ilə tanış olun</span></a>
+          </div>
+          <div class="hero-proof">
+          <span class="proof-mark" aria-hidden="true">✦</span>
+            <span>6 illik təcrübə <b>·</b> Peşəkar sertifikat</span>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-image-wrap">
+            <img src="assets/images/ali-barber.png" alt="Ali Barber, bərbər" fetchpriority="high">
+            <div class="image-shade"></div>
+            <div class="hero-photo-caption"><span class="caption-dot"></span> ALI BARBER · PEŞƏKAR BƏRBƏR</div>
+          </div>
+          <div class="hero-stamp" aria-label="6 il təcrübə">
+            <span>İŞ TƏCRÜBƏSİ</span><strong>6</strong><small>İL</small>
+          </div>
+          <span class="hero-side-note">DƏQİQLİK · KEYFİYYƏT · STİL</span>
+        </div>
+        <a class="scroll-cue" href="#services"><span></span> AŞAĞI KEÇ</a>
+      </section>
+
+      <section class="intro-strip" aria-label="Ali Barber üstünlükləri">
+        <div><span>01</span> Fərdi yanaşma</div><i></i><div><span>02</span> Peşəkar qulluq</div><i></i><div><span>03</span> Münasib qiymətlər</div><i></i><div><span>04</span> Rahat qəbul</div>
+      </section>
+
+      <section class="section section-shell" id="services">
+        <div class="section-heading">
+          <div><p class="eyebrow"><span class="eyebrow-line"></span> XİDMƏTLƏR</p><h2>Özünüzə yaraşan <em>stil.</em></h2></div>
+          <p>Hər detalda səliqə, hər görüşdə sizə uyğun nəticə.</p>
+        </div>
+        <div class="services-grid">
+          <article class="service-item"><span class="service-number">01</span><div><h3>Saç kəsimi</h3><p>Klassik və müasir kəsim</p></div><strong>7 <small>AZN</small></strong></article>
+          <article class="service-item"><span class="service-number">02</span><div><h3>Saqqal</h3><p>Forma və kontur</p></div><strong>3 <small>AZN</small></strong></article>
+          <article class="service-item"><span class="service-number">03</span><div><h3>Saç yuma</h3><p>Təravətli qulluq</p></div><strong>2 <small>AZN</small></strong></article>
+          <article class="service-item"><span class="service-number">04</span><div><h3>Lpicqa</h3><p>Səliqəli tamamlayıcı qulluq</p></div><strong>4 <small>AZN</small></strong></article>
+          <article class="service-item"><span class="service-number">05</span><div><h3>Maska</h3><p>Üz üçün qulluq</p></div><strong>3 <small>AZN</small></strong></article>
+          <article class="service-item"><span class="service-number">06</span><div><h3>Saçın rənglənməsi</h3><p>Rəng təravəti</p></div><strong>6 <small>AZN</small></strong></article>
+          <article class="service-item"><span class="service-number">07</span><div><h3>Saqqalın rənglənməsi</h3><p>Təbii görünüş</p></div><strong>4 <small>AZN</small></strong></article>
+          <article class="service-item"><span class="service-number">08</span><div><h3>Qaşın iplə düzəldilməsi</h3><p>Dəqiq forma</p></div><strong>3 <small>AZN</small></strong></article>
+          <article class="service-item"><span class="service-number">09</span><div><h3>Üz baxımı</h3><p>Təmiz və təravətli dəri</p></div><strong>5 <small>AZN</small></strong></article>
+          <article class="service-item"><span class="service-number">10</span><div><h3>Keratin</h3><p>Saça hamar və baxımlı görünüş</p></div><strong>40 <small>AZN</small></strong></article>
+        </div>
+        <p class="service-note">Xidmət və paket seçimi ilə bağlı sualınız varsa, <a href="#contact">əlaqə saxlayın</a>.</p>
+      </section>
+
+      <section class="packages-section" id="packages">
+        <div class="section section-shell">
+          <div class="section-heading">
+            <div><p class="eyebrow"><span class="eyebrow-line"></span> SİZƏ XÜSUSİ TƏKLİF</p><h2>Birlikdə daha <em>sərfəli.</em></h2></div>
+            <p>Sevdiyiniz xidmətləri xüsusi paket qiyməti ilə seçin.</p>
+          </div>
+          <div class="packages-grid">
+            <article class="package-card">
+              <div class="package-top"><span class="package-label">GÜNDƏLİK TƏRAVƏT</span><span class="package-index">01</span></div>
+              <h3>Sade</h3><p class="package-subtitle">Gündəlik görünüş üçün ideal seçim</p>
+              <ul><li>Saç kəsimi</li><li>Saqqal</li><li>Yuma</li><li>Maska</li><li>Lpicqa</li></ul>
+              <div class="package-price"><del>17 AZN</del><strong>10 <small>AZN</small></strong><span>paket qiyməti</span></div>
+              <a class="button button-outline booking-link" href="#contact" data-package="fresh">Paketi seç <span aria-hidden="true">↗</span></a>
+            </article>
+            <article class="package-card package-featured">
+              <div class="popular-tag">ƏN ÇOX SEÇİLƏN</div>
+              <div class="package-top"><span class="package-label">TAM BAXIM</span><span class="package-index">02</span></div>
+              <h3>Deluxe</h3><p class="package-subtitle">Başdan sona təravətli görünüş</p>
+              <ul><li>Saç kəsimi</li><li>Saqqal</li><li>Saqqala xına</li><li>Üz baxımı</li><li>Yuma</li></ul>
+              <div class="package-price"><del>21 AZN</del><strong>15 <small>AZN</small></strong><span>paket qiyməti</span></div>
+              <a class="button button-gold booking-link" href="#contact" data-package="signature">Paketi seç <span aria-hidden="true">↗</span></a>
+            </article>
+            <article class="package-card">
+              <div class="package-top"><span class="package-label">PREMIUM BAXIM</span><span class="package-index">03</span></div>
+              <h3>Premium</h3><p class="package-subtitle">Tam görünüş, xüsusi qulluq</p>
+              <ul><li>Saç kəsimi</li><li>Saqqal</li><li>Maska</li><li>Lpicqa</li><li>Qaş düzəltmə</li><li>Üz baxımı</li><li>Yuma</li></ul>
+              <div class="package-price"><del>27 AZN</del><strong>20 <small>AZN</small></strong><span>paket qiyməti</span></div>
+              <a class="button button-outline booking-link" href="#contact" data-package="gentleman">Paketi seç <span aria-hidden="true">↗</span></a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="about-section section-shell" id="about">
+        <div class="about-visual">
+          <a class="certificate-preview" href="assets/certificate.pdf" target="_blank" rel="noopener" aria-label="Sertifikatın orijinal PDF faylını aç">
+            <img src="assets/images/ali-certificate.jpg" alt="Ali-nin bərbər ixtisası üzrə sertifikatı" loading="lazy">
+            <span>ORİJİNAL PDF-İ AÇ <b aria-hidden="true">↗</b></span>
+          </a>
+          <span class="about-vertical">PEŞƏKARLIQ HƏR DETALDA</span>
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> ALI BARBER HAQQINDA</p>
+          <h2>Yaxşı görünüş<br><em>özünəinamdır.</em></h2>
+          <p>Salam, mən Ali. Artıq 6 ildir kişi saç və saqqal baxımı ilə məşğulam. Məqsədim sizə sadəcə kəsim deyil, özünüzü yaxşı hiss etdirən, üz cizgilərinizə uyğun səliqəli görünüş bəxş etməkdir.</p>
+          <p>Peşə-ixtisas təhsili və diqqətli yanaşma ilə hər müştərinin istəyinə uyğun nəticə yaratmağa çalışıram.</p>
+          <a class="text-link about-link" href="assets/certificate.pdf" target="_blank" rel="noopener">Sertifikata bax <span aria-hidden="true">↗</span></a>
+          <div class="about-stat"><strong>6<small> il</small></strong><span>iş təcrübəsi<br>və davamlı inkişaf</span></div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div class="section section-shell">
+          <div class="contact-heading">
+            <p class="eyebrow"><span class="eyebrow-line"></span> NÖVBƏTİ GÖRÜNÜŞÜNÜZÜ PLANLAYIN</p>
+            <h2>Stilinizə vaxt <em>ayırın.</em></h2>
+            <p>Qəbul üçün zəng edin və ya WhatsApp-da yazın. Sizə uyğun vaxtı birlikdə seçək.</p>
+            <a class="button button-gold" href="https://wa.me/994602060206" target="_blank" rel="noopener">WhatsApp-da yaz <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="contact-grid">
+            <div class="contact-details">
+              <div class="contact-card"><span class="contact-icon" aria-hidden="true">☎</span><div><small>ZƏNG EDİN</small><a href="tel:+994602060206">060 206 02 06</a><a href="tel:+994773389782">077 338 97 82</a></div></div>
+              <div class="contact-card social-card"><span class="contact-icon social-icon" aria-hidden="true">♪</span><div><small>TIKTOK</small><a href="https://www.tiktok.com/@mr.gurbanli?_r=1&amp;_t=ZS-9Bks8SKVBw8" target="_blank" rel="noopener">TikTok hesabına bax ↗</a></div></div>
+              <div class="contact-card"><span class="contact-icon" aria-hidden="true">⌖</span><div><small>ÜNVAN</small><p>Heydər Əliyev prospekti<br>Naxçıvan, Azərbaycan</p><a class="map-link" href="https://maps.google.com/?q=Heyd%C9%99r+%C6%8Fliyev+prospekti,+Nax%C3%A7%C4%B1van" target="_blank" rel="noopener">Xəritədə aç ↗</a></div></div>
+              <div class="contact-card payment-card"><span class="contact-icon" aria-hidden="true">₼</span><div><small>ÖDƏNİŞ ÜSULLARI · KOPYALAMAQ ÜÇÜN TOXUNUN</small><button class="copy-payment" type="button" data-copy="4127 2141 2161 0627"><span>ABB kart</span><strong>4127 2141 2161 0627</strong><b aria-hidden="true">⧉</b></button><button class="copy-payment" type="button" data-copy="060 206 02 06"><span>M10</span><strong>060 206 02 06</strong><b aria-hidden="true">⧉</b></button></div></div>
+            </div>
+            <div class="map-frame">
+              <iframe title="Ali Barber ünvanı — Naxçıvan" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1248.8388524840227!2d45.40795796291682!3d39.21159109464095!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4014320412f81915%3A0x227035fb2fd54548!2zOSBIZXlkyZlyIMaPbGl5ZXYgUHJvc3Bla3RpLCBOYXjDp8SxdmFuIDcwMDA!5e0!3m2!1saz!2saz!4v1795782601137!5m2!1saz!2saz" width="600" height="450" style="border:0" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+              <div class="map-label"><span class="caption-dot"></span> NAXÇIVAN, AZƏRBAYCAN</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer section-shell">
+      <a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><path d="M12 8l16 24M28 8L12 32M10 7a3 3 0 1 0 0 6 3 3 0 0 0 0-6ZM30 7a3 3 0 1 0 0 6 3 3 0 0 0 0-6ZM10 27a3 3 0 1 0 0 6 3 3 0 0 0 0-6ZM30 27a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span><span class="brand-copy"><strong>ALI <i>BARBER</i></strong><small>STİLİNİZİN ÜNVANI</small></span></a>
+      <span>© <span id="current-year">2026</span> Ali Barber. Bütün hüquqlar qorunur.</span>
+      <a href="#home">Yuxarı qayıt ↑</a>
+    </footer>
+
+    <a class="whatsapp-float" href="https://wa.me/994602060206" target="_blank" rel="noopener" aria-label="Ali ilə WhatsApp-da əlaqə saxla">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16.02 3.2A12.68 12.68 0 0 0 5.1 22.33L3.3 28.9l6.73-1.77a12.67 12.67 0 1 0 5.99-23.93Zm0 23.07c-1.84 0-3.64-.5-5.2-1.45l-.37-.22-3.87 1.02 1.03-3.77-.24-.39a10.35 10.35 0 1 1 8.65 4.81Zm5.68-7.75c-.31-.16-1.83-.9-2.11-1-.29-.1-.5-.15-.7.16-.21.31-.8 1-1 1.21-.18.2-.36.23-.67.08-.31-.16-1.3-.48-2.48-1.53-.92-.82-1.54-1.83-1.72-2.14-.18-.31-.02-.48.14-.63.14-.14.31-.36.46-.54.15-.19.2-.32.31-.52.1-.2.05-.39-.03-.55-.08-.15-.7-1.67-.96-2.29-.25-.6-.51-.52-.7-.53l-.6-.01c-.2 0-.54.08-.83.39-.28.31-1.08 1.05-1.08 2.56 0 1.52 1.1 2.98 1.25 3.18.15.21 2.17 3.32 5.27 4.66.74.32 1.32.51 1.77.65.74.24 1.42.2 1.95.12.59-.09 1.83-.75 2.08-1.47.26-.72.26-1.34.18-1.47-.08-.13-.28-.21-.59-.36Z"/></svg>
+    </a>
+    <div class="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
