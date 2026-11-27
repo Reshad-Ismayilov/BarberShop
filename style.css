@@ -33,7 +33,7 @@ button { color: inherit; font: inherit; }
 .main-nav > a:not(.nav-cta) { color: #514a40; font-size: 13px; transition: color .2s ease; }
 .main-nav > a:not(.nav-cta):hover, .text-link:hover { color: var(--gold-light); }
 .nav-cta { border: 1px solid rgba(112, 75, 25, .68); padding: 12px 16px; color: #674516; font-size: 12px; font-weight: 600; letter-spacing: .04em; }
-.nav-cta span { padding-left: 12px; }
+.nav-cta .icon-arrow { margin-left: 12px; }
 .language-picker { position: relative; display: inline-flex; align-items: center; gap: 7px; height: 44px; margin: 0; padding: 0 10px; border: 1px solid rgba(112, 75, 25, .35); background: #fffefa; color: var(--gold); transition: border-color .2s ease, box-shadow .2s ease; }
 .language-picker svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; }
 .language-trigger { position: relative; display: flex; align-items: center; min-width: 51px; padding: 0 15px 0 1px; border: 0; background: transparent; color: #39352e; font: 700 11px var(--sans); cursor: pointer; }
@@ -59,16 +59,18 @@ h1 em, h2 em { color: var(--gold-light); font-weight: 500; }
 .hero-description { max-width: 425px; margin: 24px 0 29px; color: #5f584e; font-size: 15px; line-height: 1.9; }
 .hero-actions { display: flex; align-items: center; gap: 25px; }
 .button { min-height: 47px; display: inline-flex; align-items: center; justify-content: center; gap: 20px; padding: 0 20px; font-size: 12px; font-weight: 700; letter-spacing: .035em; transition: background .2s ease, border-color .2s ease, transform .2s ease; }
+.icon-arrow { width: 14px; height: 14px; flex: 0 0 auto; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .button:hover { transform: translateY(-2px); }
 .button-gold { color: #fffdf9; background: var(--gold); border: 1px solid var(--gold); }
 .button-gold:hover { color: #29251f; background: #efd6a4; border-color: #b88a42; }
 .button-outline { color: #674516; background: transparent; border: 1px solid rgba(112, 75, 25, .62); }
 .button-outline:hover { background: rgba(201, 166, 107, .1); border-color: var(--gold-light); }
 .text-link { color: #514b42; font-size: 11px; transition: color .2s ease; }
-.text-link span { margin-left: 8px; color: var(--gold); }
+.text-link .icon-arrow { margin-left: 8px; color: var(--gold); vertical-align: -3px; }
 .intro-button { gap: 0; }
 .hero-proof { display: flex; align-items: center; gap: 13px; margin-top: 47px; color: #5f584e; font-size: 11px; letter-spacing: .015em; }
-.proof-mark { color: var(--gold); font-size: 14px; }
+.proof-mark { color: var(--gold); }
+.proof-mark svg { display: block; width: 14px; height: 14px; fill: currentColor; }
 .hero-proof b { color: var(--gold); padding-inline: 4px; }
 .hero-visual { height: 460px; width: 100%; max-width: 465px; justify-self: end; position: relative; padding: 0 23px 18px 0; }
 .hero-image-wrap { height: 100%; width: 100%; position: relative; overflow: hidden; background: #29251e; }
@@ -119,7 +121,7 @@ h2 { margin-bottom: 0; font-size: clamp(35px, 4vw, 49px); line-height: 1.16; let
 .package-subtitle { margin: 0; color: #5f584e; font-size: 11px; }
 .package-card ul { list-style: none; display: grid; gap: 12px; margin: 22px 0 21px; padding: 17px 0; border-block: 1px solid var(--line); }
 .package-card li { color: #39352e; font-size: 12px; }
-.package-card li::before { content: "✳"; color: var(--gold); margin-right: 9px; font-size: 9px; }
+.package-card li::before { content: ""; display: inline-block; width: 6px; height: 6px; margin: 0 9px 1px 0; border: 1px solid var(--gold); border-radius: 50%; }
 .package-price { display: grid; grid-template-columns: auto 1fr; align-items: center; column-gap: 11px; margin-top: auto; margin-bottom: 17px; }
 .package-price del { color: #5f584e; font-size: 12px; }
 .package-price strong { color: var(--gold); font-family: var(--serif); font-size: 38px; font-weight: 600; line-height: 1; }
@@ -132,7 +134,7 @@ h2 { margin-bottom: 0; font-size: clamp(35px, 4vw, 49px); line-height: 1.16; let
 .certificate-preview { width: 100%; height: 410px; display: grid; place-items: center; position: relative; overflow: hidden; background: #ffffff; border: 1px solid rgba(126, 103, 65, .26); box-shadow: 0 12px 32px rgba(69, 52, 25, .12); }
 .certificate-preview img { width: 100%; height: 100%; object-fit: contain; }
 .certificate-preview > span { position: absolute; right: 12px; bottom: 12px; left: 12px; display: flex; justify-content: space-between; align-items: center; padding: 10px 12px; background: rgba(255, 255, 255, .97); border: 1px solid var(--line); color: #573b13; font-size: 10px; font-weight: 700; letter-spacing: .08em; }
-.certificate-preview > span b { font-size: 13px; }
+.certificate-preview > span .icon-arrow { width: 13px; height: 13px; }
 .about-visual::before { content: ""; position: absolute; z-index: -1; inset: 17px 0 0 17px; border: 1px solid rgba(168, 121, 54, .45); }
 .about-vertical { position: absolute; top: 0; left: -25px; writing-mode: vertical-rl; color: #82704f; font-size: 8px; letter-spacing: .17em; transform: rotate(180deg); }
 .about-copy .eyebrow { margin-bottom: 19px; }
@@ -152,17 +154,20 @@ h2 { margin-bottom: 0; font-size: clamp(35px, 4vw, 49px); line-height: 1.16; let
 .contact-grid { display: grid; grid-template-columns: .82fr 1.18fr; gap: 25px; }
 .contact-details { display: grid; align-content: start; gap: 11px; }
 .contact-card { min-height: 95px; display: flex; gap: 15px; padding: 19px; background: #fffefa; border: 1px solid var(--line); }
-.contact-icon { display: grid; place-items: center; flex: 0 0 32px; height: 32px; border: 1px solid rgba(112, 75, 25, .48); border-radius: 50%; color: var(--gold); font-size: 17px; }
+.contact-icon { display: grid; place-items: center; flex: 0 0 32px; height: 32px; border: 1px solid rgba(112, 75, 25, .48); border-radius: 50%; color: var(--gold); }
+.contact-icon > svg { display: block; width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.contact-icon > .tiktok-icon { width: 16px; height: 16px; fill: currentColor; stroke: none; }
 .contact-card > div { display: grid; align-content: start; gap: 7px; }
 .contact-card small { color: var(--gold); font-size: 10px; font-weight: 700; letter-spacing: .1em; }
 .contact-card a, .contact-card p { margin: 0; color: #302c26; font-size: 13px; line-height: 1.5; }
 .contact-card .map-link { color: #674516; font-size: 11px; }
+.contact-card .icon-link { display: inline-flex; align-items: center; gap: 5px; width: fit-content; }
 .payment-card { min-height: 133px; }
 .payment-card > div { width: 100%; }
 .copy-payment { width: 100%; display: flex; align-items: center; gap: 9px; padding: 5px 0; border: 0; border-bottom: 1px solid rgba(79, 65, 44, .13); background: transparent; cursor: pointer; text-align: left; }
 .copy-payment span { min-width: 50px; color: #514a40; font-size: 11px; }
 .copy-payment strong { color: #302c26; font-size: 12px; font-weight: 600; letter-spacing: .045em; }
-.copy-payment b { margin-left: auto; color: var(--gold); font-size: 16px; font-weight: 400; }
+.copy-payment .copy-icon { width: 15px; height: 15px; flex: 0 0 auto; margin-left: auto; fill: none; stroke: var(--gold); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
 .copy-payment:hover strong { color: #674516; }
 .map-frame { min-height: 320px; position: relative; overflow: hidden; border: 1px solid var(--line); background: #e7e0d2; }
 .map-frame iframe { display: block; width: 100%; height: 100%; min-height: 320px; filter: grayscale(.18) contrast(.92) brightness(1.02); }
@@ -173,7 +178,8 @@ h2 { margin-bottom: 0; font-size: clamp(35px, 4vw, 49px); line-height: 1.16; let
 .footer-brand .brand-mark svg { width: 22px; height: 22px; }
 .footer-brand .brand-copy strong { font-size: 11px; }
 .footer-brand .brand-copy small { font-size: 8px; }
-.site-footer > a:last-child { color: #674516; }
+.site-footer > a:last-child { display: inline-flex; align-items: center; gap: 6px; color: #674516; }
+.site-footer > a:last-child .icon-arrow { width: 13px; height: 13px; }
 .whatsapp-float { position: fixed; z-index: 30; right: 24px; bottom: 24px; width: 56px; height: 56px; display: grid; place-items: center; border-radius: 50%; background: #24c466; color: white; box-shadow: 0 7px 26px #0008; transition: transform .2s ease, box-shadow .2s ease; }
 .whatsapp-float:hover { transform: translateY(-3px); box-shadow: 0 10px 30px #0009; }
 .whatsapp-float svg { width: 31px; height: 31px; }

@@ -115,18 +115,18 @@ const phraseTranslations = {
   "WhatsApp-da yaz": ["Message on WhatsApp", "Написать в WhatsApp", "WhatsApp'tan yazın"],
   "ZƏNG EDİN": ["CALL US", "ПОЗВОНИТЕ", "BİZİ ARAYIN"],
   "TIKTOK": ["TIKTOK", "TIKTOK", "TIKTOK"],
-  "TikTok hesabına bax ↗": ["Visit TikTok profile ↗", "Открыть профиль TikTok ↗", "TikTok profilini gör ↗"],
+  "TikTok hesabına bax": ["Visit TikTok profile", "Открыть профиль TikTok", "TikTok profilini gör"],
   "ÜNVAN": ["ADDRESS", "АДРЕС", "ADRES"],
   "Heydər Əliyev prospekti": ["Heydar Aliyev Avenue", "Проспект Гейдара Алиева", "Haydar Aliyev Caddesi"],
   "Naxçıvan, Azərbaycan": ["Nakhchivan, Azerbaijan", "Нахчыван, Азербайджан", "Nahçıvan, Azerbaycan"],
-  "Xəritədə aç ↗": ["Open map ↗", "Открыть карту ↗", "Haritada aç ↗"],
+  "Xəritədə aç": ["Open map", "Открыть карту", "Haritada aç"],
   "ÖDƏNİŞ ÜSULLARI · KOPYALAMAQ ÜÇÜN TOXUNUN": ["PAYMENT METHODS · TAP TO COPY", "СПОСОБЫ ОПЛАТЫ · НАЖМИТЕ, ЧТОБЫ СКОПИРОВАТЬ", "ÖDEME YÖNTEMLERİ · KOPYALAMAK İÇİN DOKUNUN"],
   "ABB kart": ["ABB card", "Карта ABB", "ABB kartı"],
   "M10": ["M10", "M10", "M10"],
   "NAXÇIVAN, AZƏRBAYCAN": ["NAKHCHIVAN, AZERBAIJAN", "НАХЧЫВАН, АЗЕРБАЙДЖАН", "NAHÇIVAN, AZERBAYCAN"],
   "STİLİNİZİN ÜNVANI": ["YOUR DESTINATION FOR STYLE", "ВАШ АДРЕС СТИЛЯ", "TARZINIZIN ADRESİ"],
   "Ali Barber. Bütün hüquqlar qorunur.": ["Ali Barber. All rights reserved.", "Ali Barber. Все права защищены.", "Ali Barber. Tüm hakları saklıdır."],
-  "Yuxarı qayıt ↑": ["Back to top ↑", "Вернуться наверх ↑", "Yukarı dön ↑"]
+  "Yuxarı qayıt": ["Back to top", "Вернуться наверх", "Yukarı dön"]
 };
 
 const interfaceText = {
